@@ -1,5 +1,5 @@
 * Home
 * Journals
-* * [[David Calkins Journal]]
+  * [[David Calkins Journal]]
 * Deliverables
 * Miscellaneous
