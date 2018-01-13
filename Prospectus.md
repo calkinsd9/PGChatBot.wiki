@@ -10,7 +10,7 @@ David has a somewhat odd past. He already has a Bachelor's Degree from GVSU and 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin quis convallis ipsum. Nullam non nibh dapibus, cursus est sed, aliquam mauris. Interdum et malesuada fames ac ante ipsum primis in faucibus. Duis gravida facilisis massa. Interdum et malesuada fames ac ante ipsum primis in faucibus. Fusce facilisis mi ut mollis commodo. Donec libero ligula, mattis et sollicitudin a, mattis ut sapien. Sed tellus est, vehicula sed nibh hendrerit, gravida aliquet lorem. Donec pharetra tellus quis euismod gravida. 
 
 ### Kimberlin Steffens: 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin quis convallis ipsum. Nullam non nibh dapibus, cursus est sed, aliquam mauris. Interdum et malesuada fames ac ante ipsum primis in faucibus. Duis gravida facilisis massa. Interdum et malesuada fames ac ante ipsum primis in faucibus. Fusce facilisis mi ut mollis commodo. Donec libero ligula, mattis et sollicitudin a, mattis ut sapien. Sed tellus est, vehicula sed nibh hendrerit, gravida aliquet lorem. Donec pharetra tellus quis euismod gravida. 
+Kim is graduating with her Computer Science degree this semester, with a minor in mathematics. Since this past summer, she has been interning at Gordon Food Service in database administration, where she has learned more about SQL Server and Oracle databases, as well as learned more about scripting and various data-centered tools (e.g. SQL Server Integration Services, Actuate BIRT). She uses PL/SQL and T-SQL extensively there. As for general programming knowledge, she is most comfortable with Java, Python, and C/C++. Additionally, she has some beginner’s knowledge of web development technologies such as JavaScript and HTML/CSS. 
 
 ## Anticipation of Growth Areas
 ### Andrew Van Maanen: 
@@ -23,7 +23,7 @@ Though it's an "optional" part of the project, I'd really like to learn more abo
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin quis convallis ipsum. Nullam non nibh dapibus, cursus est sed, aliquam mauris. Interdum et malesuada fames ac ante ipsum primis in faucibus. Duis gravida facilisis massa. Interdum et malesuada fames ac ante ipsum primis in faucibus. Fusce facilisis mi ut mollis commodo. Donec libero ligula, mattis et sollicitudin a, mattis ut sapien. Sed tellus est, vehicula sed nibh hendrerit, gravida aliquet lorem. Donec pharetra tellus quis euismod gravida. 
 
 ### Kimberlin Steffens: 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin quis convallis ipsum. Nullam non nibh dapibus, cursus est sed, aliquam mauris. Interdum et malesuada fames ac ante ipsum primis in faucibus. Duis gravida facilisis massa. Interdum et malesuada fames ac ante ipsum primis in faucibus. Fusce facilisis mi ut mollis commodo. Donec libero ligula, mattis et sollicitudin a, mattis ut sapien. Sed tellus est, vehicula sed nibh hendrerit, gravida aliquet lorem. Donec pharetra tellus quis euismod gravida. 
+Much of this project will be using things very new to me. I have not worked before with sensors, chatbots, or products like Alexa/Google Home. While I’m definitely familiar with databases, NoSQL databases will also be new. I’m very interested in being able to learn more about these topics as well as machine learning, if we get to that point. Outside of technical skills, I will be able to gain a little experience being able to work directly with a customer and I anticipate on picking up some new team skills with our usage of ZenHub. 
 
 # Project Description
 ## Background
