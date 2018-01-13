@@ -44,4 +44,14 @@ Procter & Gamble has an emerging business in smart products that take traditiona
 * 
 
 ## Relevant Ethical Principles
-**0.00.** Some ethical principle from that one document
+**2.03.** Use the property of a client or employer only in ways properly authorized, and with the client’s or employer’s knowledge and consent.
+
+**3.02.** Ensure proper and achievable goals and objectives for any project on which they work or propose.
+
+**5.04.** Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.
+
+**7.05.** Give a fair hearing to the opinions, concerns, or complaints of a colleague.
+
+**8.04.** Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
+
+(to be continued)
