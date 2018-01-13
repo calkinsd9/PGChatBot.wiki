@@ -6,6 +6,6 @@
   * [[Kimberlin Steffens Journal]]
 
 * Deliverables
-
+  * [[Prospectus]]
 * Miscellaneous
   * [[Repo Policies]]
