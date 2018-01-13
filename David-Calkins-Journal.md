@@ -6,11 +6,11 @@
 * Added develop branch for git flow workflow and tested it following repo policies. 
 * Added repo policies to repo and copied to wiki page.
 
-### 01/13/2018 (1.0 hour)
+### 01/13/2018 (1.5 hours)
 * Added organization to the wiki by creating a sidebar.
 * Created a prospectus document template
 * Created a relevant Epic in gitHub and mapped sections of the document to issues. The goal here is to get (me) used to creating issues and to get (the team) used to moving issues on the boards so that we don't end up stepping on each other's toes.
 * Assigned team members to their relevant sections of the document
 * Messaged the team re: information Kim needs for her email response to the client
 
-## Total Hours: 3.0 hours
+## Total Hours: 3.5 hours
