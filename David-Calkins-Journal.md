@@ -1,4 +1,16 @@
 ## David's Work Log
 ### 01/11/2018 (2.0 hours)
-Initialized a README to give the repo at least one code file. Created templates for group member journal pages. Started work on the group git repo policies / how-to document for our workflow. Plan to have this done by tonight or Saturday afternoon. Added develop branch for git flow workflow and tested it following repo policies. Added repo policies to repo and copied to wiki page.
+* Initialized a README to give the repo at least one code file. 
+* Created templates for group member journal pages. 
+* Started work on the group git repo policies / how-to document for our workflow. Plan to have this done by tonight or Saturday afternoon. 
+* Added develop branch for git flow workflow and tested it following repo policies. 
+* Added repo policies to repo and copied to wiki page.
 
+### 01/13/2018 (1.0 hour)
+* Added organization to the wiki by creating a sidebar.
+* Created a prospectus document template
+* Created a relevant Epic in gitHub and mapped sections of the document to issues. The goal here is to get (me) used to creating issues and to get (the team) used to moving issues on the boards so that we don't end up stepping on each other's toes.
+* Assigned team members to their relevant sections of the document
+* Messaged the team re: information Kim needs for her email response to the client
+
+## Total Hours: 3.0 hours
