@@ -48,10 +48,15 @@ Procter & Gamble has an emerging business in smart products that take traditiona
 
 **3.02.** Ensure proper and achievable goals and objectives for any project on which they work or propose.
 
+**3.11.** Ensure adequate documentation, including significant problems discovered and solutions adopted, for any project on which they work.
+
 **5.04.** Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.
+
+**6.08.** Take responsibility for detecting, correcting, and reporting errors in software and associated documents on which they work.
 
 **7.05.** Give a fair hearing to the opinions, concerns, or complaints of a colleague.
 
+**8.01.** Further their knowledge of developments in the analysis, specification, design, development, maintenance and testing of software and related documents, together with the management of the development process.
+
 **8.04.** Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
 
-(to be continued)
