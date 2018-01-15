@@ -11,5 +11,8 @@
 
 **11:15 - 11:35pm**: Finished the eight ethical principles for the prospectus.
 
-## Total: 1.8 hours
+### 01/14/2018 (0.75 hours)
+**9:00 - 9:45pm**: Looked over new additions to the prospectus. Compiled document over our team's experience and sent out a reply email to P&G with it attached.
+
+## Total: 2.55 hours
 
