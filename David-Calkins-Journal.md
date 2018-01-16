@@ -14,4 +14,8 @@
 * Messaged the team re: information Kim needs for her email response to the client
 * Did the project description and my personal sections in the Prospectus
 
-## Total Hours: 4.0 hours
+### 01/16/2018 (0.25 hours)
+* Added an issue to research potential platforms in prep for next week's meeting
+* Wrote group on slack
+
+## Total Hours: 4.25 hours
