@@ -18,4 +18,8 @@
 * Added an issue to research potential platforms in prep for next week's meeting
 * Wrote group on slack
 
-## Total Hours: 4.25 hours
+### 01/18/2018 (1.0 hours)
+* Researched chatbot platforms and frameworks for the project. Posted findings in slack channel
+* Started a talking points document so team-mates can collaborate on questions for initial P&G meeting
+
+## Total Hours: 5.25 hours
