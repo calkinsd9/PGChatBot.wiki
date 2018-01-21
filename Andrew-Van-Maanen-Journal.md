@@ -6,4 +6,7 @@
 * (0.25) Read up on Zenhub and replied to Kim's email with customer.
 * (0.75) Added my information to the prospectus.
 
-## Total Hours: 1.5 hours
+### 01/21/2018 (1.0 hours)
+* (1.0) Research into Amazon Lex and Watson Chatbot.
+
+## Total Hours: 2.5 hours
