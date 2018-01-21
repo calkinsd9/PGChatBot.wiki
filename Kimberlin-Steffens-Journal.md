@@ -14,5 +14,9 @@
 ### 01/14/2018 (0.75 hours)
 **9:00 - 9:45pm**: Looked over new additions to the prospectus. Compiled document over our team's experience and sent out a reply email to P&G with it attached.
 
-## Total: 2.55 hours
+### 01/21/2018 (1.0 hours)
+**1:30 - 2:30am**: Reviewed the documents that David posted on the Slack channel and did just a little of my own research regarding the topic of working with Alexa vs. Google Home. Edited the talking points document. 
+
+
+## Total: 3.55 hours
 
