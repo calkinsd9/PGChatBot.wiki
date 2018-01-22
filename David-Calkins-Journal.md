@@ -22,4 +22,8 @@
 * Researched chatbot platforms and frameworks for the project. Posted findings in slack channel
 * Started a talking points document so team-mates can collaborate on questions for initial P&G meeting
 
-## Total Hours: 5.25 hours
+### 01/22/2018 (0.5 hours)
+* More platform and framework research
+* Small addition to P&G meeting taking points (re: company affiliations)
+
+## Total Hours: 5.75 hours
