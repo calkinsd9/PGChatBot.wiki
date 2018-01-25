@@ -1,1 +1,1 @@
-Welcome to the PGChatBot wiki!
+This wiki is no longer the official wiki of this project (nor is this the right repo). Please make journal, wiki,and code contributions to https://github.com/pngdongt/GVSU_capstone_chatbot.
